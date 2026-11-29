@@ -307,7 +307,8 @@ Visual history searches use the selected lines, including their newlines.
 ### Submodules and bundles
 
 Vim Codex loads at startup. In a Git worktree, press `\cc` at the cursor or
-with text selected to ask a question or request an edit. The setup helper
+with text selected to ask a question or request an edit. The vimrc grants Codex
+full filesystem and network access as your user, including Git commits. The setup helper
 installs the pinned private plugin when your Git credentials can read
 `marianposaceanu/vim-codex`. If access is unavailable, the other plugins still
 install. After authenticating with GitHub, rerun the helper below.

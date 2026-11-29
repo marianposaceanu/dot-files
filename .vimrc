@@ -1,5 +1,8 @@
 set nocompatible
 
+" Allow Vim Codex to commit and run commands with this account's permissions.
+let g:codex_peer_sandbox = 'danger-full-access'
+
 syntax on
 
 " OSX Faster performance
