@@ -307,6 +307,24 @@ Visual history searches use the selected lines, including their newlines.
 
 ### Submodules and bundles
 
+Vim Codex loads at startup. In a Git worktree, press `\cc` at the cursor or
+with text selected to ask a question or request an edit. The setup helper
+installs the pinned private plugin when your Git credentials can read
+`marianposaceanu/vim-codex`. If access is unavailable, the other plugins still
+install. After authenticating with GitHub, rerun the helper below.
+
+To use the plugin for the first time, install the Codex CLI if needed
+(`brew install --cask codex`) and sign in to its dedicated Codex home:
+
+```sh
+plugin=~/.vim/pack/bundles/start/vim-codex
+mkdir -p -m 700 "$plugin/.local/codex"
+CODEX_HOME="$plugin/.local/codex" codex login
+```
+
+The Brewfile installs Iosevka SS08 for Ghostty. The zsh prompt uses
+`›` before the directory and shows `•` when the Git worktree has changes.
+
 Initialize or update pinned plugins:
 
 ```sh

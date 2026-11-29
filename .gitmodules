@@ -41,3 +41,8 @@
 [submodule ".vim/pack/bundles/opt/vim-rhubarb"]
 	path = .vim/pack/bundles/opt/vim-rhubarb
 	url = https://github.com/tpope/vim-rhubarb.git
+[submodule ".vim/pack/bundles/start/vim-codex"]
+	path = .vim/pack/bundles/start/vim-codex
+	url = https://github.com/marianposaceanu/vim-codex.git
+	branch = main
+	update = none

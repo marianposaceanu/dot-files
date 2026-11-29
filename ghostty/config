@@ -3,7 +3,7 @@
 # ==============================================================================
 
 # Primary macOS CoreText font and comfortable HiDPI size.
-font-family = "Berkeley Mono Regular"
+font-family = "Iosevka SS08"
 font-size = 16
 
 # Disable contextual alternates such as programming ligature substitutions.

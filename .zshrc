@@ -51,6 +51,9 @@ SAVEHIST=50000
 
 if [[ -f "$ZSH/oh-my-zsh.sh" ]]; then
   source "$ZSH/oh-my-zsh.sh"
+  # Use single-cell Iosevka glyphs for the prompt and dirty worktree.
+  PROMPT=${PROMPT//➜/›}
+  ZSH_THEME_GIT_PROMPT_DIRTY=${ZSH_THEME_GIT_PROMPT_DIRTY//✗/•}
 else
   print -u2 -- "[zshrc] Warning: oh-my-zsh not found at $ZSH"
 fi
