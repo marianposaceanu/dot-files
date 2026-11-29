@@ -1,2 +1,2 @@
-{:rubies ["latest"]
- :default-ruby "latest"}
+{:rubies ["4.0.10" "latest"]
+ :default-ruby "4.0.10"}
